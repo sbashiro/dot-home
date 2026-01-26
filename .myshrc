@@ -12,6 +12,8 @@ alias ll='ls -lh'
 
 alias p="ps -o ruser,pid,pcpu,pmem,state,etime,lstart,command -u $USER"
 
-if [ -n "$(command -v wslinfo)" ]; then
-    alias clip='(iconv -t utf-16 | clip.exe)'
+if [ "$(uname)" = 'Darwin' ]; then
+    alias copy='pbcopy'
+elif [ -n "$(command -v wslinfo)" ]; then
+    alias copy='(iconv -t utf-16 | clip.exe)'
 fi
