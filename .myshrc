@@ -11,6 +11,7 @@ alias la='ls -lah'
 alias ll='ls -lh'
 
 alias p="ps -o ruser,pid,pcpu,pmem,state,etime,lstart,command -u $USER"
+alias pu='ps -o ruser,pid,pcpu,pmem,state,etime,lstart,command -u '
 
 if [ "$(uname)" = 'Darwin' ]; then
     alias copy='pbcopy'
