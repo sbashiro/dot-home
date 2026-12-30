@@ -1,7 +1,7 @@
 [user]
 	name = "John Doe"
 	email = "johndoe@gmail.com"
-	signingkey = /home/jodo/.ssh/git_id_ed25519.pub
+	signingkey = 0123456789ABCDEF0123456789ABCDEF01234567
 [sendemail]
 	smtpencryption = tls
 	smtpuser = "johndoe@gmail.com"
@@ -11,7 +11,7 @@
 [pw]
 	server = "https://patchwork.kernel.org"
 	user = jodo
-	token = 12345678901234567890
+	token = 01234567890123456789
 [color]
 	ui = true
 [core]
@@ -22,7 +22,7 @@
 	prompt = false
 [fetch]
 	prune = true
-[gpg]
-	format = ssh
 [commit]
+	gpgsign = true
+[tag]
 	gpgsign = true
